@@ -36,3 +36,12 @@ npm run build
 ## クレジット
 
 Noru character and room artwork: created for this project. GB Studio / Binjgbのライセンスは `LICENSE` と `public/game/js/README.md` を参照。フォントと会話UIはModRetroのオリジナルスターターを使用しています。公開ページはGoogle FontsのNoto Sans JPとShippori Minchoを使用し、オフラインでは代替フォントで表示されます。
+
+## 公開先
+
+- ゲーム：https://noru-moonlit-treasures.vercel.app
+- GitHub：https://github.com/ufoo68/noru-moonlit-treasures
+
+mainへのpushでVercelが自動デプロイします。公式プレイヤーには、埋め込み画面で操作ボタンを表示するCSSを追加しています。
+
+検証：ブラウザで移動・5つの星の回収・青い椅子でのTHE ENDまで通しプレイ済み。公開URLでゲームの起動と390px幅のレイアウトを確認済み。実機スマートフォンのタッチ操作は未検証です。
