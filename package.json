@@ -1,0 +1,12 @@
+{
+  "name": "noru-moonlit-treasures",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "export": "node scripts/package-export.mjs",
+    "build": "node scripts/verify-export.mjs",
+    "dev": "node scripts/serve.mjs",
+    "start": "node scripts/serve.mjs"
+  }
+}

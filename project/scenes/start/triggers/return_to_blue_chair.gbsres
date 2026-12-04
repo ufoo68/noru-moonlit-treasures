@@ -1,0 +1,49 @@
+{
+  "_resourceType": "trigger",
+  "id": "noru-chair",
+  "_index": 0,
+  "symbol": "trigger_return_to_blue_chair",
+  "prefabId": "",
+  "name": "Return to blue chair",
+  "x": 3,
+  "y": 25,
+  "width": 5,
+  "height": 3,
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "noru-event-24",
+      "command": "EVENT_IF_VALUE",
+      "args": {
+        "variable": "0",
+        "operator": ">=",
+        "comparator": 5
+      },
+      "children": {
+        "true": [
+          {
+            "id": "noru-event-22",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": [
+                "All five stars!\nThe moon is smiling.",
+                "My blue chair is\nwarm and soft...",
+                "PURRR...\nGood night, Noru.\nTHE END"
+              ]
+            }
+          }
+        ],
+        "false": [
+          {
+            "id": "noru-event-23",
+            "command": "EVENT_TEXT",
+            "args": {
+              "text": "My favorite chair.\nStars: $00$ / 5\nMore to discover!"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "leaveScript": []
+}

@@ -1,0 +1,61 @@
+{
+  "_resourceType": "actor",
+  "id": "noru-star-2",
+  "_index": 1,
+  "symbol": "actor_moon_fragment_2",
+  "prefabId": "",
+  "name": "Moon fragment 2",
+  "coordinateType": "tiles",
+  "x": 23,
+  "y": 8,
+  "frame": 0,
+  "animate": false,
+  "spriteSheetId": "3f09f113-1d48-586f-99b0-1794381a3378",
+  "paletteId": "",
+  "direction": "down",
+  "moveSpeed": 1,
+  "animSpeed": 15,
+  "isPinned": false,
+  "persistent": false,
+  "collisionGroup": "",
+  "collisionExtraFlags": [],
+  "prefabScriptOverrides": {},
+  "script": [
+    {
+      "id": "noru-event-6",
+      "command": "EVENT_INC_VALUE",
+      "args": {
+        "variable": "0"
+      }
+    },
+    {
+      "id": "noru-event-7",
+      "command": "EVENT_SOUND_PLAY_EFFECT",
+      "args": {
+        "type": "beep",
+        "pitch": 6,
+        "duration": 0.12,
+        "wait": true
+      }
+    },
+    {
+      "id": "noru-event-8",
+      "command": "EVENT_TEXT",
+      "args": {
+        "text": "A moon fragment!\nStars: $00$ / 5"
+      }
+    },
+    {
+      "id": "noru-event-9",
+      "command": "EVENT_ACTOR_DEACTIVATE",
+      "args": {
+        "actorId": "$self$"
+      }
+    }
+  ],
+  "startScript": [],
+  "updateScript": [],
+  "hit1Script": [],
+  "hit2Script": [],
+  "hit3Script": []
+}

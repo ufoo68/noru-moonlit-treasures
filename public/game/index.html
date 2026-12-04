@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="stylesheet" href="css/style.css" />
+    <title>Noru - Moonlit Treasures</title>
+    <meta name="author" content="Codex" />
+    <style type="text/css"> body { background-color:#202850; }</style>
+    
+  <style>
+/* Adapt the official player's existing controls to embedded phones. */
+@media(max-width:640px){
+ body{background:#111c30!important}
+ #game{position:absolute!important;top:0;width:100%;height:calc(100% - 185px)!important;justify-content:center}
+ #game canvas{width:100%!important;height:100%!important;object-fit:contain;margin:0;display:block}
+ #controller{display:block!important;height:185px;bottom:0!important;transform:none!important;opacity:.9}
+ #controller_dpad{transform:scale(.75);transform-origin:bottom left;left:0;bottom:10px}
+ #controller_a{right:12px;bottom:95px}
+ #controller_b{right:82px;bottom:55px}
+ #controller_start{right:12px;bottom:10px}
+ #controller_select{right:82px;bottom:10px}
+}
+@media(min-width:641px){#controller{display:none!important}}
+</style></head>
+  <body>
+    <div id="game">
+      <canvas id="mainCanvas" width="256" height="224">No Canvas Support</canvas>
+    </div>
+    <div id="controller">
+      <div id="controller_dpad">
+        <div id="controller_left"></div>
+        <div id="controller_right"></div>
+        <div id="controller_up"></div>
+        <div id="controller_down"></div>
+      </div>
+      <div id="controller_select" class="capsuleBtn">Select</div>
+      <div id="controller_start" class="capsuleBtn">Start</div>
+      <div id="controller_b" class="roundBtn">B</div>
+      <div id="controller_a" class="roundBtn">A</div>
+    </div>      
+    <script src="js/binjgb.js"></script>
+    <script src="js/script.js"></script>
+    <script src="js/debugger.js"></script>
+</body>

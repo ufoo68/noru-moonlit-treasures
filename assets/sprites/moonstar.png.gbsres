@@ -1,0 +1,129 @@
+{
+  "_resourceType": "sprite",
+  "id": "3f09f113-1d48-586f-99b0-1794381a3378",
+  "name": "Moon Star",
+  "symbol": "sprite_moon_star",
+  "states": [
+    {
+      "id": "ccd87abd-b246-5bcc-bd3f-95b43a9753d3",
+      "name": "",
+      "animationType": "fixed",
+      "flipLeft": false,
+      "animations": [
+        {
+          "id": "7b58e858-ee1c-5ba2-8ca5-ebadc53e269e",
+          "frames": [
+            {
+              "id": "e050bb89-5a14-569e-b1e3-bbc4b13ed394",
+              "tiles": [
+                {
+                  "id": "74de397e-8dea-5a68-8591-efba87d9ff61",
+                  "x": 0,
+                  "y": 0,
+                  "sliceX": 0,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                },
+                {
+                  "id": "c4e8dc75-9fa9-52c8-80df-9f6fc099eff4",
+                  "x": 8,
+                  "y": 0,
+                  "sliceX": 8,
+                  "sliceY": 0,
+                  "flipX": false,
+                  "flipY": false,
+                  "palette": 0,
+                  "paletteIndex": 0,
+                  "objPalette": "OBP0",
+                  "priority": false
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "118b8fba-cb27-5b1b-842b-a04a1b570e37",
+          "frames": [
+            {
+              "id": "e0422021-6e3f-5d77-9ff0-32094a264793",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "375131e3-0d73-595e-ae3c-2a5def2ae141",
+          "frames": [
+            {
+              "id": "8edcdc3d-ea17-50ca-95f1-6ca891a40659",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "67c1ce27-ae60-55f2-b3a2-40e24d0b3b13",
+          "frames": [
+            {
+              "id": "d6afb91c-13a4-59b7-a10a-975f47fea0d5",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "143406de-2459-558a-a9a1-cb447e234b38",
+          "frames": [
+            {
+              "id": "4af30fce-c363-5cc3-a730-3e0840f416b7",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "90879b7a-c5a4-59bd-acfe-f3f7e8dc84ae",
+          "frames": [
+            {
+              "id": "913a8d03-5f7c-5c59-9039-69664dcf83bd",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "c160f7e8-88a6-5ca3-ad54-303ca5cc642f",
+          "frames": [
+            {
+              "id": "215cb4dc-06c0-5589-8851-828600d2d990",
+              "tiles": []
+            }
+          ]
+        },
+        {
+          "id": "69609489-3d00-5913-91c0-f1262759f0d9",
+          "frames": [
+            {
+              "id": "0f93384c-bc0a-5bb7-aa2b-bddf11f06fca",
+              "tiles": []
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "numTiles": 2,
+  "canvasOriginX": 0,
+  "canvasOriginY": 0,
+  "canvasWidth": 16,
+  "canvasHeight": 16,
+  "boundsX": 0,
+  "boundsY": -8,
+  "boundsWidth": 16,
+  "boundsHeight": 16,
+  "animSpeed": 15,
+  "filename": "moonstar.png",
+  "width": 16,
+  "height": 16,
+  "checksum": "86c719c7dde6effe1967bb283bf770ad9e99f471"
+}

@@ -1,0 +1,18 @@
+{
+  "_resourceType": "palette",
+  "id": "default-sprite",
+  "name": "Noru Ivory and Silver",
+  "colors": [
+    "F5E6BB",
+    "F8F0E0",
+    "93949B",
+    "17233E"
+  ],
+  "defaultName": "Default Sprites",
+  "defaultColors": [
+    "F8F0E0",
+    "D88078",
+    "B05010",
+    "000000"
+  ]
+}

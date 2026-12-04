@@ -1,0 +1,13 @@
+{
+  "_resourceType": "background",
+  "id": "ae66657b-ec64-5e2c-a7e1-da06f249061f",
+  "name": "Moonlit Room",
+  "symbol": "bg_moonlit_room",
+  "tileColors": "",
+  "filename": "moonroom.png",
+  "width": 32,
+  "height": 32,
+  "imageWidth": 256,
+  "imageHeight": 256,
+  "autoColor": true
+}

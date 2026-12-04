@@ -1,0 +1,11 @@
+{
+  "_resourceType": "variables",
+  "variables": [
+    {
+      "id": "0",
+      "name": "Moon fragments",
+      "symbol": "var_moon_fragments"
+    }
+  ],
+  "constants": []
+}
